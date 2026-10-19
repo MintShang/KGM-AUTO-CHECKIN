@@ -16,7 +16,7 @@ function setRepoSecret(name, value) {
   }
 
   execFileSync("gh", ["secret", "set", name, "--repo", repository], {
-    input: https://github.com/qfmc7040/KGM-AUTO-CHECKIN,
+    input: value,
     encoding: "utf8",
     env: {
       ...process.env,
